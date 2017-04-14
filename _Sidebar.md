@@ -1,5 +1,5 @@
-# Overview
+## Overview
 [[Get Started]]
 
-# Documentation
+## Documentation
 [[Formiga Manager]]
