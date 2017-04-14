@@ -2,7 +2,7 @@
 
 ### Initialization
 Initialization consists of reading the `_Languages.txt` file (which is a json), which will make `FormigaManager` aware of the available languages, their string files and their English names (necessary for comparing with the system's language).  
-You can also call initialization so it already loads a language (it will call `SetLanguage`).
+You can also call initialization so it already loads a language (it will call `SetLanguage()`).
 
     public static void Initialize();
 > Reads the language file. Does **NOT** set a language
@@ -20,3 +20,8 @@ Setting a language consists of loading its strings from its file. When a languag
     public static void SetLanguage(int languageIndex);
 > Sets the language to the desired one.  
 > If *languageIndex* is smaller than 0 or bigger than the number of languages available, it will try to load a language that matches the system's language. If that is not possible, it will load the default language set through the editor
+
+#### Others
+    public static string[] availableLanguages;
+> Returns an array of all languages available.  
+> Use this array's indexes for setting a language.
