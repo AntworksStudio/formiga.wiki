@@ -7,19 +7,16 @@ You can also call initialization so it already loads a language (it will call `S
     public static void Initialize();
 > Reads the language file. Does **NOT** set a language
 
-    
     public static void Initialize(int languageIndex);
 > Reads the language file and sets the language passed as parameter
 
 ### Setting a language
 Setting a language consists of loading its strings from its file. When a language is set, `FormigaManager` will call `OnLanguageSet` action, which will update all `FormigaTextComponents` on the scene.
 
-    /* Called when a language is set and tells all subscribed FormigaTextComponents to update themselves to the new language.
-    ** All FormigaTextComponents subscribe themselves on OnEnable */
     public static event Action OnLanguageSet;
+> Called when a language is set and tells all subscribed `FormigaTextComponents` to update themselves to the new language.  
+> All `FormigaTextComponents` subscribe themselves on `OnEnable`
 
-    /* Sets the language to the desired one.
-    ** If languageIndex is smaller than 0 or bigger than the number of languages available, it will try to
-    ** load a language that matches the system's language. If that is not possible, it will load the default language
-    ** set through the editor */
     public static void SetLanguage(int languageIndex);
+> Sets the language to the desired one.  
+> If *languageIndex* is smaller than 0 or bigger than the number of languages available, it will try to load a language that matches the system's language. If that is not possible, it will load the default language set through the editor
