@@ -17,7 +17,8 @@ The `FormigaText.cs` file is also generated.
 #### _Formiga.json
 All entries, categories and languages are stored in the `_Formiga` file.  
 When the Formiga Editor opens, it will read from this file, where all the information is stored.  
-`_Formiga` is the most important file for _Formiga_. All other files can be generated from this file, so please be careful when moving or merging projects.
+`_Formiga` is the most important file for _Formiga_. All other files can be generated from this file, so please be careful when moving or merging projects.  
+> OBS: For more on Formiga's json files, check [[Formiga Json]].
 
 #### String files
 Apart from `_Formiga`, `Formiga Editor` will also generate a _json_ file for each language. These files contain all the strings for that specific language, and are used on runtime only by **Formiga Manager**.  
@@ -54,3 +55,10 @@ If you want to access the strings above, for example, get them with:
 
     FormigaText.PLAYER_LABEL;  
     FormigaText.ExampleCategory.GAME_LABEL;
+
+***
+### Formiga Manager
+`Formiga Manager` is responsible for Formiga's **runtime** execution.  
+It will load `_Languages` and the string file for the current language. The strings will fill the `FormigaManager.localizedStrings` array `FormigaText` accesses.  
+It will also let all `FormigaTextComponent`s know when the language has changed so they can update themselves.  
+> OBS: for more on Formiga Manager, check [[Formiga Manager]]
