@@ -4,7 +4,7 @@ Bellow, we explain briefly the general idea behind each of them.
 
 ### Formiga Editor
 The Editor allows for managing entries, categories and languages. This includes adding, deleting, updating and organizing everything.
-
+[[editor_window.png]]
 
 In the Editor, you can add, delete and update your categories, entries and languages.  
 The Editor than generates a number of .json files and the FormigaText class.
