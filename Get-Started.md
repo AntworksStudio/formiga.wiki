@@ -1,6 +1,6 @@
 **1.** Download the Formiga package from the **Unity Asset store** and import it into your project  
 
-**2.** On the top menu bar, click ```Formiga -> Editor``` to open the strings editor  
+**2.** On the top menu bar, click ```Window -> Formiga -> Formiga Editor``` to open the strings editor  
 
 **3.** Add the languages you will localize for and fill the list with your keys and strings  
 
