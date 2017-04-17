@@ -1,4 +1,4 @@
-**Formiga** is composed of the following essencial elements: **Formiga Editor**, **Formiga Manager** and **Formiga Text**.
+**Formiga** is composed of the following essential elements: **Formiga Editor**, **Formiga Manager** and **Formiga Text**.
 
 Bellow, we explain briefly the general idea behind each of them.
 
