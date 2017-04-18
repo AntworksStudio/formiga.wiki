@@ -7,3 +7,5 @@
 [[Formiga Manager]]
 
 [[Formiga Json]]
+
+[[Formiga Text Component]]
