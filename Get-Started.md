@@ -11,5 +11,5 @@ a. **Through the inspector**: just add the ```FormigaTextComponent``` to your Un
 
 b. **Through code**: all your keys can be accessed through ```FormigaText.<your_key>```, and your categories through ```FormigaText.<your_category>.<your_key>```  
 
-**6.** **Initializing**: just call ```FormigaManager.Initialize()``` on any script on either ```Start()``` or ```Awake()```
+**6.** **Initializing**: just call ```FormigaManager.Initialize(-1)``` on any script on either ```Start()``` or ```Awake()```
 
