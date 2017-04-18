@@ -1,4 +1,4 @@
-`FormigaTextComponent` is the easiest way to use _Formiga_.  
+`FormigaTextComponent` is the easiest way to use `Formiga`.  
 Add it to any **Unity UI Text** object to get something like this:
 
 [[images/text_component.png]]
