@@ -6,7 +6,7 @@
 [[Watch Out]]
 
 ## Documentation
-[[Formiga editor]]
+[[Formiga Editor]]
 
 [[Formiga Manager]]
 
