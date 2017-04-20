@@ -1,0 +1,7 @@
+- Não pode key vazia
+- Não pode key inválida
+- Cuidado ao mudar key
+- Não vai atualizar componente quando atualizar uma key
+- Não tem undo
+- Uma vez salvas as mudanças, não tem mais volta
+- Não verifica palavras reservadas
