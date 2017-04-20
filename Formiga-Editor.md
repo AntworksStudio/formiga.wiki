@@ -31,7 +31,14 @@ Moving categories and entries is for organization only.
 This button will pop a new field on the top of your entry list. Add the name of your new category and click _Create_. The new category will be added immediatelly to the bottom of the list.  
 > NOTE: Watch out for naming! Check the [[Watch Out]] section.
 
+### Delete Language
+Lets you chose a language (a _column_) to remove.
 
+### Add Language
+Choose the language you wish to add and a new column will appear.
+
+### Set Default Language
+Lets you choose your project's default language. It will be loaded when [[Formiga Manager]] can't match the user's system's language with one of the project's available languages.
 
 - Não pode key vazia
 - Não pode key inválida
