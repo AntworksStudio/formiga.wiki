@@ -21,6 +21,7 @@ The _search fields_ on the upper part of the editor window will search on their 
 ### Edit Entries
 Allows for **editing keys** and **deleting entries**.  
 > NOTE: editing a key **WILL NOT** update the components that reference it. You'll need to manually update them.  
+> NOTE: Watch out for naming! Check the [[Watch Out]] section.
 
 ### Edit Categories
 Allows for **deleting categories**, **moving categories** and **moving entries between categories**.  
