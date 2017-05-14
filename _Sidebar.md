@@ -3,7 +3,7 @@
 
 [[How It Works]]
 
-[[Watch Out]]
+[[Caveats]]
 
 ## Documentation
 [[Formiga Editor]]
