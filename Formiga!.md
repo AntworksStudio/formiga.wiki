@@ -32,3 +32,8 @@ To start adding and editing strings, just open the editor by clicking `Window ->
 
 ### Import and Export
 You can Import and Export your strings in csv files!
+
+***
+
+## Get Started!
+Click [[here|Get Started]] start using Formiga right away!
