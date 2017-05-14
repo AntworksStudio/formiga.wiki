@@ -20,3 +20,15 @@ Use the _key_ and _category_ **you** defined to access your string. Whenever you
 ### Reference it through Code!
 All your _keys_ become C# class properties, so you can count on your Text Editor to auto-complete your _keys_ for you!  
 [[images/auto_complete.png]]
+
+***
+
+### Easy to use
+To use it in runtime, simply call `FormigaManager.Initialize()` anywhere in any script!
+
+To start adding and editing strings, just open the editor by clicking `Window -> Formiga -> Formiga Editor`
+
+***
+
+### Import and Export
+You can Import and Export your strings in csv files!
