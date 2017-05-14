@@ -1,5 +1,5 @@
 ## What is Formiga?
-`Formiga` is a _Text Localization Tool for Unity_, built by [Antworks Studio](antworks.itch.io) out of the necessity of having a tool that was **powerfull, yet easy to use**.  
+`Formiga` is a _Text Localization Tool for Unity_, developed by [Antworks Studio](antworks.itch.io) out of the necessity of having a tool that was **powerfull, yet easy to use**.  
 
 ## What does it do?
 ### Editor
