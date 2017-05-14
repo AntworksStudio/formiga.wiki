@@ -7,6 +7,8 @@
 
 [[Caveats]]
 
+[[Support and FAQ]]
+
 ## Documentation
 [[Formiga Editor]]
 
