@@ -28,13 +28,13 @@ The **Refresh button** will reload the __Formiga_ file, reseting all your change
 ### Adding Entries
 Every category will have an empty entry on the bottom. To add a new entry, simply fill the **key** field and **press enter**.
 > NOTE: You cannot add an entry without entering its key.  
-> NOTE: Watch out for naming! Check the [[Watch Out]] section.
+> NOTE: Watch out for naming! Check the [[Caveats]] section.
 
 ### Editing Entries
 Click the **"Edit Entries" button** on the top bar.  
 Allows for **editing keys** and **deleting entries**.  
 > NOTE: editing a key **WILL NOT** update the components that reference it. You'll need to manually update them.  
-> NOTE: Watch out for naming! Check the [[Watch Out]] section.
+> NOTE: Watch out for naming! Check the [[Caveats]] section.
 
 ### Moving Entries
 The _arrow buttons_ before each entry allow you to move them up and down inside that category for organization purposes.
@@ -51,7 +51,7 @@ The **Sort Keys button** will sort the keys in each category.
 ## Categories
 ### Add Category
 This button will pop a new field on the top of your entry list. Add the name of your new category and click _Create_. The new category will be added immediatelly to the bottom of the list.  
-> NOTE: Watch out for naming! Check the [[Watch Out]] section.
+> NOTE: Watch out for naming! Check the [[Caveats]] section.
 
 ### Edit Categories
 This button allows for **deleting categories**, **moving categories** and **moving entries between categories**.  
