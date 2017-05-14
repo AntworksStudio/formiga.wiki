@@ -18,4 +18,5 @@ Use the _key_ and _category_ **you** defined to access your string. Whenever you
 ***
 
 ### Reference it through Code!
-All your _keys_ become C# class properties, so you can count on your Text Editor to auto-complete your _keys_ for you!
+All your _keys_ become C# class properties, so you can count on your Text Editor to auto-complete your _keys_ for you!  
+[[images/auto_complete.png]]
