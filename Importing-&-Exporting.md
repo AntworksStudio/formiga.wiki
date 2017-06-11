@@ -3,17 +3,22 @@ Formiga currently supports Importing and Exporting .csv files. These functionali
 ## Exporting
 The exported csv file will be located in the `Assets/Formiga/Export & Import/` folder, with the name `Export.csv`  
 
-An exported file will have the first line composed of a "keys" label and all languages' display name. The following lines will each represent an entry. For example, the editor on the image bellow will be exported into the following csv: 
+An exported file will have the first line composed of a "keys" label and all languages' display name.  
+The following lines will represent either en entry or a category in which all following the entries after it will be in. Categories are always preceded by a "**:**" mark.  
+For example, the editor on the image bellow will be exported into the following csv: 
 [[images/editor_window.png]]   
-> keys, English, Português, Espanol  
-> PLAYER_LABEL,Player,Jogador,Jugador  
-> GAME_LABEL,Game,Jogo,Juego  
+> keys, English, Português, Español  
+> :FormigaText  
 > SETTINGS_LABEL,Settings,Configurações,Ajustes  
-
-Note that the exported file mantains the entries' order, but _categories_ are lost.  
+> PLAYER_LABEL,Player,Jogador,Jugador  
+> :Game  
+> GAME_LABEL,Game,Jogo,Juego  
+> :ExampleCategory  
 
 ## Importing
 To import a csv file, place it in the folder: `Assets/Formiga/Export & Import/` and name it `Import.csv`  
 
-The imported file shall have the exact same format as the exported file. Which means the first line shall contain the language's name and each of the following lines shall represent an entry.  
-We recomend exporting your current strings and add your new strings or languages into that file. This way it should be easier to import correctly.
+The imported file shall have the exact same format as the exported file. Which means the first line shall contain the language's name and each of the following lines shall represent an entry or a category, which shall be preceded by a ":" mark.  
+We recomend exporting your current strings and add your new strings or languages into that file. This way it should be easier to import correctly.  
+
+Note that Imported languages don't come with all the information required by Formiga, which are its english name and Ietf tag. When importing, Formiga will try to match the imported language's name with one of the NativeNames available at C#'s Globalization.CultureInfo.
