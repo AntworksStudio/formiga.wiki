@@ -1,4 +1,4 @@
-Formiga currently supports Importing and Exporting .csv files. These functionalities are still in early stages, so please read the following instructions.  
+`Formiga` currently supports Importing and Exporting .csv files. These functionalities are still in early stages, so please read the following instructions.  
 
 ## Exporting
 The exported csv file will be located in the `Assets/Formiga/Export & Import/` folder, with the name `Export.csv`  
@@ -21,4 +21,4 @@ To import a csv file, place it in the folder: `Assets/Formiga/Export & Import/` 
 The imported file shall have the exact same format as the exported file. Which means the first line shall contain the language's name and each of the following lines shall represent an entry or a category, which shall be preceded by a ":" mark.  
 We recomend exporting your current strings and add your new strings or languages into that file. This way it should be easier to import correctly.  
 
-Note that Imported languages don't come with all the information required by Formiga, which are its english name and Ietf tag. When importing, Formiga will try to match the imported language's name with one of the NativeNames available at C#'s Globalization.CultureInfo.
+Note that Imported languages don't come with all the information required by `Formiga`, which are its english name and Ietf tag. When importing, `Formiga` will try to match the imported language's name with one of the NativeNames available at C#'s Globalization.CultureInfo.
