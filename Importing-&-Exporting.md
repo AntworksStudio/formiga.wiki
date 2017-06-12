@@ -24,3 +24,11 @@ We recomend exporting your current strings and add your new strings or languages
 Note that Imported languages don't come with all the information required by `Formiga`, which are its english name and Ietf tag. When importing, `Formiga` will try to match the imported language's name with one of the NativeNames available at C#'s Globalization.CultureInfo.  
 
 ## Format
+`Formiga` uses a standard CSV format, which you can easily check [here](https://en.wikipedia.org/wiki/Comma-separated_values#Basic_rules). It is the standard used by *_Google Spreadsheets_*, so you can also use it to safely open your exported csvs and generate the file to import into `Formiga`.  
+Here are some highlights of this csv format: 
+* All fields are separated by commas only  
+* Fields that already contain commas, double quotes or line breaks shall be double quoted  
+> Example: `Formiga is the best tool like, ever!` becomes `"Formiga is the best tool like, ever!"`
+* Double quotes in fields must become a pair of double quotes  
+> Example: `She said: "Formiga is great!"` becomes `"She said: ""Formiga is great!"""`  
+  
